@@ -1,0 +1,640 @@
+canonical_identifier: bkk:krp/KR6p0141/v1
+canonical_location: https://kanripo.org/bkk/KR6p0141/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說大乘無量壽莊嚴清淨平等覺經會集
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/CC/CC006/CC006n0006.xml
+    old_id: CC006n0006
+  edition:
+    short: bkk
+editions:
+- short: 選集
+  label: 選集
+  source_xml_id: wit.orig
+- short: CC
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0141_000.yaml, hash: 'sha256:02e7ff4b9edf4f229a137660c95f73ac500eed98d4c8368f77c4ba66b1579805'}
+  - {seq: 1, filename: KR6p0141_001.yaml, hash: 'sha256:c47c5c8af1badf3f4cf472e1a34a271bc3a4a2c3fca5fda4f3d1f522544ad88e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0141_000.markers.yaml, hash: 'sha256:dfd3cdbeb4911f453ba2fc2c25d3c40cba795ee5ed662f1bcb43a7d49c41c151'}
+  - {seq: 1, role: markers, filename: assets/KR6p0141_001.markers.yaml, hash: 'sha256:56da91b0fd9618347a6194033599c6a42fb876b26764ce412a4bc0c8b814e1df'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0141_CC_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0141_CC_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: 初印原序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0141_CC_000-mulu-3
+    span:
+    - front
+    - 629
+    - 629
+  label: 重印無量壽經五種原譯會集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0141_CC_000-mulu-4
+    span:
+    - front
+    - 3710
+    - 3710
+  label: 題偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0141_CC_000-mulu-5
+    span:
+    - front
+    - 3710
+    - 3710
+  label: 會校無量壽經粗竣敬題三偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0141_CC_000-mulu-6
+    span:
+    - front
+    - 3817
+    - 3817
+  label: 聽佛軒課餘宴坐二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0141_CC_000-mulu-7
+    span:
+    - front
+    - 3938
+    - 3938
+  label: 經行
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0141_CC_000-mulu-8
+    span:
+    - front
+    - 3996
+    - 3996
+  label: 靜觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-juan-start
+    span:
+    - body
+    - 0
+    - 21014
+  label: 佛說大乘無量壽莊嚴清淨平等覺經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 五種原譯目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-2
+    span:
+    - body
+    - 134
+    - 134
+  label: 法會聖眾第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-3
+    span:
+    - body
+    - 234
+    - 234
+  label: 德遵普賢第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-4
+    span:
+    - body
+    - 820
+    - 820
+  label: 大教緣起第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-5
+    span:
+    - body
+    - 1195
+    - 1195
+  label: 法藏因地第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-6
+    span:
+    - body
+    - 1661
+    - 1661
+  label: 至心精進第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-7
+    span:
+    - body
+    - 2140
+    - 2140
+  label: 發大誓願第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-8
+    span:
+    - body
+    - 3944
+    - 3944
+  label: 必成正覺第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-9
+    span:
+    - body
+    - 4232
+    - 4232
+  label: 積功累德第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-10
+    span:
+    - body
+    - 4656
+    - 4656
+  label: 圓滿成就第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-11
+    span:
+    - body
+    - 4852
+    - 4852
+  label: 皆願作佛第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-12
+    span:
+    - body
+    - 4994
+    - 4994
+  label: 國界嚴淨第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-13
+    span:
+    - body
+    - 5262
+    - 5262
+  label: 光明徧照第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-14
+    span:
+    - body
+    - 5562
+    - 5562
+  label: 壽眾無量第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-15
+    span:
+    - body
+    - 5783
+    - 5783
+  label: 寶樹徧國第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-16
+    span:
+    - body
+    - 5963
+    - 5963
+  label: 菩提道場第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-17
+    span:
+    - body
+    - 6237
+    - 6237
+  label: 堂舍樓觀第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-18
+    span:
+    - body
+    - 6380
+    - 6380
+  label: 泉池功德第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-19
+    span:
+    - body
+    - 6759
+    - 6759
+  label: 超世希有第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-20
+    span:
+    - body
+    - 6971
+    - 6971
+  label: 受用具足第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-21
+    span:
+    - body
+    - 7208
+    - 7208
+  label: 德風華雨第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-22
+    span:
+    - body
+    - 7371
+    - 7371
+  label: 寶蓮佛光第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-23
+    span:
+    - body
+    - 7523
+    - 7523
+  label: 決證極果第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-24
+    span:
+    - body
+    - 7646
+    - 7646
+  label: 十方佛讚第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-25
+    span:
+    - body
+    - 7795
+    - 7795
+  label: 三輩往生第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-26
+    span:
+    - body
+    - 8239
+    - 8239
+  label: 往生正因第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-27
+    span:
+    - body
+    - 8687
+    - 8687
+  label: 禮供聽法第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-28
+    span:
+    - body
+    - 9109
+    - 9109
+  label: 歌嘆佛德第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-29
+    span:
+    - body
+    - 9411
+    - 9411
+  label: 大士神光第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-30
+    span:
+    - body
+    - 9616
+    - 9616
+  label: 願力宏深第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-31
+    span:
+    - body
+    - 9891
+    - 9891
+  label: 菩薩修持第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-32
+    span:
+    - body
+    - 10186
+    - 10186
+  label: 真實功德第三十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-33
+    span:
+    - body
+    - 10524
+    - 10524
+  label: 壽樂無極第三十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-34
+    span:
+    - body
+    - 10876
+    - 10876
+  label: 勸諭策進第三十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-35
+    span:
+    - body
+    - 11382
+    - 11382
+  label: 心得開明第三十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-36
+    span:
+    - body
+    - 11665
+    - 11665
+  label: 濁世惡苦第三十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-37
+    span:
+    - body
+    - 12764
+    - 12764
+  label: 重重誨勉第三十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-38
+    span:
+    - body
+    - 13042
+    - 13042
+  label: 如貧得寶第三十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-39
+    span:
+    - body
+    - 13405
+    - 13405
+  label: 禮佛現光第三十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-40
+    span:
+    - body
+    - 14013
+    - 14013
+  label: 慈氏述見第三十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-41
+    span:
+    - body
+    - 14253
+    - 14253
+  label: 邊地疑城第四十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-42
+    span:
+    - body
+    - 14638
+    - 14638
+  label: 惑盡見佛第四十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-43
+    span:
+    - body
+    - 15187
+    - 15187
+  label: 菩薩往生第四十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-44
+    span:
+    - body
+    - 15525
+    - 15525
+  label: 非是小乘第四十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-45
+    span:
+    - body
+    - 15770
+    - 15770
+  label: 受菩提記第四十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-46
+    span:
+    - body
+    - 16059
+    - 16059
+  label: 獨留此經第四十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-47
+    span:
+    - body
+    - 16267
+    - 16267
+  label: 勤修堅持第四十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-48
+    span:
+    - body
+    - 16450
+    - 16450
+  label: 福慧始聞第四十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-49
+    span:
+    - body
+    - 16690
+    - 16690
+  label: 聞經獲益第四十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-50
+    span:
+    - body
+    - 17005
+    - 17005
+  label: 跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-51
+    span:
+    - body
+    - 19462
+    - 19462
+  label: 印經功德姓名
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0141_CC_001-mulu-52
+    span:
+    - body
+    - 20153
+    - 20153
+  label: 大經合讚
+  type: mulu
+  level: 1
+hash: sha256:ec2206e1a9e5bad306db810990a9a03ead373ee3cf71f16675b739c36a1564c2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
