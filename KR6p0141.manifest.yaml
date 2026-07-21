@@ -18,17 +18,17 @@ editions:
 - short: CC
 assets:
   parts:
-  - {seq: 0, filename: KR6p0141_000.yaml, hash: 'sha256:89737d6f8b75cf20cf0ffa41663fcc6aa930720930fce596853b26e39d0d8dbf'}
+  - {seq: 0, filename: KR6p0141_000.yaml, hash: 'sha256:e9f66a4bab7a8314177a0976ec5dde4ca8715459c71e097b6dd79f05fcfd4939'}
   - {seq: 1, filename: KR6p0141_001.yaml, hash: 'sha256:7296d8cd279ec1d4f730937909f183c93d056ca41c0370c5fe11ad2dd9187423'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0141_000.markers.yaml, hash: 'sha256:48addbe4a7ddac315c46c44ca85c20f9ebe6010b8892e8202cda578427220bd5'}
+  - {seq: 0, role: markers, filename: assets/KR6p0141_000.markers.yaml, hash: 'sha256:c4d58cab23124a6da91e747bc3b61a5e46f85fd06dab595c7450d11d5131e210'}
   - {seq: 1, role: markers, filename: assets/KR6p0141_001.markers.yaml, hash: 'sha256:8203cd4d845369609ef9745775447070d303b2e73364c2c9f2d72e16ce4ba2b9'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6p0141_CC_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0141_CC_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 初印原序
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0141_CC_000-mulu-3
     span:
-    - front
+    - body
     - 629
     - 629
   label: 重印無量壽經五種原譯會集序
@@ -58,7 +58,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0141_CC_000-mulu-4
     span:
-    - front
+    - body
     - 3710
     - 3710
   label: 題偈
@@ -68,7 +68,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0141_CC_000-mulu-5
     span:
-    - front
+    - body
     - 3710
     - 3710
   label: 會校無量壽經粗竣敬題三偈
@@ -78,7 +78,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0141_CC_000-mulu-6
     span:
-    - front
+    - body
     - 3817
     - 3817
   label: 聽佛軒課餘宴坐二首
@@ -88,7 +88,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0141_CC_000-mulu-7
     span:
-    - front
+    - body
     - 3938
     - 3938
   label: 經行
@@ -98,7 +98,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0141_CC_000-mulu-8
     span:
-    - front
+    - body
     - 3996
     - 3996
   label: 靜觀
@@ -634,7 +634,7 @@ table_of_contents:
   label: 大經合讚
   type: mulu
   level: 1
-hash: sha256:8ed4fb33b50ab719a84a77dc87360e252208e00699434d735b8f822170872905
+hash: sha256:d7492a6d452602685a2c48990bb2285908ed4968db3799f70be4359e284359c8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
